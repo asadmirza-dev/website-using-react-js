@@ -1,0 +1,29 @@
+.footer{
+    margin: 10px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+    border-top: 1px solid #333;
+    background-color: #EBECFE;
+    border-radius: 10px;
+}
+
+.footer p{
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+.footer ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer ul li{
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin: 0 1rem;
+    list-style: none;
+    white-space: nowrap; 
+    
+}

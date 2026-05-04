@@ -1,0 +1,71 @@
+.testimonial {
+    margin: 100px auto;
+    padding: 0 50px;
+    position: relative;
+    max-width: 1400px;
+
+}
+
+.next-btn,
+.back-btn {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    background-color: #9c21a0;
+    border-radius: 50%;
+    padding: 1rem;
+    cursor: pointer;
+    width: 50px;
+
+
+}
+
+.back-btn {
+    right: auto;
+    left: 0;
+}
+.testimonial-card {
+    overflow: hidden;
+
+}
+
+.testimonial-card ul{
+    display: flex;
+    width: 200%;
+    transition: all 0.5s ease;
+    overflow-x: hidden;
+}
+
+.testimonial-card ul li{
+    list-style: none;
+    width: 50%;
+    padding: 1rem;
+}
+.slide{
+    padding: 1rem;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    color: #676767;
+    line-height: 1.4;
+    border-radius: 10px;
+}
+.slide img{
+    width: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #212EA0;
+}
+p{
+    width: 100%;
+}
+.user-info{
+    display: flex;
+align-items: center;
+margin-bottom:1rem;
+font-size:1rem;
+}
+.user-text{
+    display: flex;
+    flex-direction: column;
+    margin-left: 1rem;
+}
